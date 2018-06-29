@@ -1,0 +1,3 @@
+# Welcome to the LocusGpsTracker wiki!
+
+Do you have some RC controlled panes or copters, especially FPV? I have and I want to have possibility to find it in case of crash. So I am using small GPS tracker. This program allow me watch location realtime on screen of my cell phone. Tracker has independent battery and send location every 2 seconds. In case of crash phone show actual location (in case tracker can connect GSM) or last known. Also in browser I can check tracket current status (connected to GSM, has GPS position).
