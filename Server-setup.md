@@ -1,2 +1,1 @@
-I use Amazon EC2 Linux AMI (micro instance).
-To configure it use the following commands:
+To configure LocusGpsTracker on the Linux server use the following commands (tested on Amazon EC2 Linux AMI micro instance):
