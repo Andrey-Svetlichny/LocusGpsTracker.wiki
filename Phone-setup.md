@@ -1,5 +1,16 @@
+You can use any software that displays GPX track in real time.
+
+Track address
+```
+http://<address of your server>:20300/gpx
+```
+Tracker status (open in browser)
+```
+http://<address of your server>:20300
+```
+
 I use [Locus Map Pro](https://play.google.com/store/apps/details?id=menion.android.locus.pro&hl=en) on android phone.
-To configure Locus to show the track realtime on the screen:
+## Locus configuration
 
 Menu -> "More functions" -> "Live tracking"
 
